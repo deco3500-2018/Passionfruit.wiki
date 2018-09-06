@@ -37,13 +37,21 @@ Excessive usage of mobile devices can lead a user to engage the behaviour of “
 As teenagers are young and impressionable, having limited social support and lacking social skills can result in them being outcasted from society, or cause them to develop mental illnesses in future. One instance of this is social interaction anxiety, which is characterized as the extreme fear of social situations or interactions with others, and of being judged by or scrutinized by others, especially when amongst strangers in public. The fact that online interactions provide lowered social anxiety compared to real life interactions, makes it a useful alternative for people living with social anxiety to carry out interactions in a less direct manner. However, this in itself may very well result in the overdependence and overuse of smartphones, which ultimately leads to social isolation and withdrawal (Lee, Chang, Lin, & Cheng, 2014).
 
 ### 2.2.4 Compulsive Psychological Behaviour
+Lee, Chang, Lin, and Cheng (2014) investigated the dark side of compulsive smartphone usage, and their study indicated that certain negative psychological traits and compulsive behaviours, and technostress are likely to occur in people who are too attached to their mobile devices. Such traits include (but are not limited to) social anxiety, locus of control, materialism, as well as the need for touch. Technostress can be described as a form of modern stress that is induced by the inability to adapt/cope with new technologies in a healthy manner (Lee, Chang, Lin, & Cheng, 2014). The following diagram outlines the factors of technostress.
+
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/Proposal/2.4%20TechnoStress.PNG)
+
+The need for touch and social interaction anxiety are motivators for smartphone usage and the pleasure obtained from it, which in turn increases the reliance on smartphones. On the other hand, materialism and locus of control are personality traits that aid in explaining compulsive behaviour. In addition to that, both social interaction anxiety and the need for touch act as predictors of compulsive behaviour, which is described as an anxiety reliever and a source of gratification. Locus of control is known as the extent of an individual’s belief in their ability to affect the outcome of events through their own actions. There exists two forms of locus of control; internal and external. The former states that the occurrence of events and behaviours are influenced by one’s personal decisions and efforts (internal forces) within their lives, whereas the latter is the belief that events are not within one’s control, but of external forces. It is stated that people with stronger tendency towards external locus of control tend to exhibit increased compulsive mobile phone usage, as they believe that nothing is really under their control, ergo they do not look for ways to curb their excessive mobile phone usage (Lee, Chang, Lin, & Cheng, 2014).
+
+Lee, Change, Lin, and Chang (2014) also determined that compulsive mobile phone usage was defined by how frequently users checked on their mobile phones. People who exhibit this behaviour find it difficult to control the amount of time they spend on their devices and are also easily distracted by them. Furthermore, compulsive users also show signs of restlessness when attempting to curb their usage, and worsening of significant relationships with people around them. The consequences of which, is psychological distress such as depression, stress, and the feeling of isolation (Lee, Chang, Lin, & Cheng, 2014). Finally, the researchers concluded that all four factors mentioned have to be kept in check by smartphone users, so as to strike a balance between using their devices and living their lives to the fullest, without jeopardizing their health or relationships. It was also determined that external locus of control and materialism seem to be the most influential factors leading to compulsive usage of smartphones, of which will be taken into consideration when designing for a solution.
+
 ## 2.3 Existing Solutions
 There are several existing apps on the iOS app store and Google Play store that are similar to our project, however the purpose of their app is significantly different to what our team is proposing. Nevertheless, they are worth analysing as our target audience is similar, and we share certain design elements and gamification components. Six apps falling under two different categories, will be analysed to determine what components and elements contributed to its success or failure.
 
 ### 2.3.1 Forceful Control
 ScreenTime, FamilyTime, and Parental Control & Kid Tracker are apps that appear to be designed for parents who want to have control over their children’s devices, and wish to monitor their every movement. The following table displays the functionalities that these 3 apps offer (from the parent’s device).
 
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/2.3.1%20Forceful%20Control.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/Proposal/2.3.1%20Forceful%20Control.PNG)
 
 Common functionality include an overview of their child’s app usage, and scheduling of screen time allowances, as well as specific app blockers, and instant app lockdowns. These functionalities provide parents with the ability to monitor, and limit their child from overusing their device. More controlling and excessively invasive functionalities include remotely viewing of text messages, viewing of web and search history, enabling a contacts watchlist (with alerts), and even location geofences, which are virtual Geo-fences around places you want alerts when your child checks in or out from. 
 
@@ -94,11 +102,11 @@ This app will have the following functionalities:
 ## 3.2 Initial Sketches
 The UI of our mobile application will be a minimalist design style, which allows the user to easily retrieve and navigate to the most relevant information effectively with minimal use of graphical elements. Our application will follow this guideline which will use clear and concise headlines, simple and basic icons, colour extraction and negative space to create a minimal look.
 
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/3.2%20Initial%20sketches%2001.PNG)
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/3.2%20Initial%20sketches%2002.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/Proposal/3.2%20Initial%20sketches%2001.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/Proposal/3.2%20Initial%20sketches%2002.PNG)
 
 # 4.0 Plan of Work
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/4.0%20Plan%20of%20work.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/Proposal/4.0%20Plan%20of%20work.PNG)
 
 ## 4.1 Research Phase
 In this phase, the team will extensively and rigorously research on our domain/problem space. This is to ensure the team gains a better understanding of the domain and potential solutions. Research will be obtained through journal articles, observations and user testing. This phase is vital as it forms the basis of the project.
@@ -148,11 +156,11 @@ Weng Lam is majoring in User Experience Design. She believes that by being invol
 ### 5.1.1 Tool and Meetings
 The following table describes the softwares that our team will be using, with a brief description of their purpose.
 
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/5.1.1%20Tools%20and%20Meetings.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/Proposal/5.1.1%20Tools%20and%20Meetings.PNG)
 
 The team will also be making use of the weekly practical and workshop sessions to meet up, discuss, and work on the project. The following table provides details of these weekly sessions
 
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/5.1.1%20Tools%20and%20Meetings%2001.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/Proposal/5.1.1%20Tools%20and%20Meetings%2001.PNG)
 
 ## 5.2 SCORE Analysis
 ### 5.2.1 Strengths
