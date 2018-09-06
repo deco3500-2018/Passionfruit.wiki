@@ -180,3 +180,65 @@ After doing some research and data gathering for our project, we will produce di
 
 ### 5.2.4 Responses
 Although our prototype will be a human-centered design, users may not respond to the app as expected by our team. Users may not be able to fully appreciate the functionalities without a fully functional app where they can add their own tasks and see for themselves how useful it could be. This should be mitigated with a fully functional app, however users may also find that our app does not suit their specific needs and hence uninstall or not use it at all.
+
+# 6.0 References
+Anderson, A., Huttenlocher, D., Kleinberg, J., & Leskovec, J. (2013). Steering user behavior with badges. Paper presented at the 22nd international conference on World Wide Web, Rio de Janeiro.
+
+Antin, J., & Churchill, E. F. (2011). Badges in social media: A social psychological perspective. In CHI 2011 Gamification Workshop Proceedings (Vancouver, BC, Canada, 2011).
+
+Campbell, A. (n.d.). No, you’re probably not “addicted” to your smartphone – but you might use it too much. Retrieved August 30, 2018, from http://theconversation.com/no-youre-probably-not-addicted-to-your-smartphone-but-you-might-use-it-too-much-89853 
+
+Cho, K.-S., & Lee, J.-M. (2017). Influence of smartphone addiction proneness of young children on problematic behaviors and emotional intelligence: Mediating self-assessment effects of parents using smartphones. Computers in Human Behavior, 66, 303–311. https://doi.org/10.1016/j.chb.2016.09.063
+
+FamilyTime Parental Control. (2018). Retrieved from https://play.google.com/store/apps/details?id=io.familytime.dashboard&hl=en_AU 
+
+Forest. (2018). Retrieved from https://www.forestapp.cc/en/ 
+
+Goodman, A. (1990). Addiction: definition and implications. Addiction, 85(11), 1403–1408. https://doi.org/10.1111/j.1360-0443.1990.tb01620.x
+
+Hamari, Juho & Koivisto, Jonna. (2013). Social motivations to use gamification: An empirical study of gamifying exercise. ECIS 2013 - Proceedings of the 21st European Conference on Information Systems. 
+
+‎Hold - technology tamed on the App Store. (2018). Retrieved from https://itunes.apple.com/no/app/hold-technology-
+tamed/id1021172924?mt=8 
+
+Hopper-Losenicky, K. (2010). Risk communication in the Internet Age: Parental challenges in monitoring the Internet use of adolescents [Ebook] (p. 24). Iowa State University. Retrieved from https://lib.dr.iastate.edu/cgi/viewcontent.cgi?article=2758&context=etd 
+
+Jeffrey H. Kuznekoff & Scott Titsworth (2013) The Impact of Mobile Phone Usage on Student Learning, Communication Education, 62:3, 233-252, DOI: 10.1080/03634523.2013.767917
+
+Kim, R., Lee, K.-J., & Choi, Y.-J. (2015). Mobile Phone Overuse Among Elementary School Students in Korea: Factors Associated With Mobile Phone Use as a Behavior Addiction. Journal of Addictions Nursing, 26(2), 81–85. https://doi.org/10.1097/JAN.0000000000000074 
+
+Lee, Y.-K., Chang, C.-T., Lin, Y., & Cheng, Z.-H. (2014). The dark side of smartphone usage: Psychological traits, compulsive behavior and technostress. Computers in Human Behavior, 31, 373–383. https://doi.org/10.1016/j.chb.2013.10.047
+
+Leggett & Rossouw (2014) The impact of technology use on couple relationships: a neuropsychology perspective. International Journal of Neuropsychotherapy, 2 (1) (2014), pp. 44-57
+
+Liu, Q.-Q., Zhang, D.-J., Yang, X.-J., Zhang, C.-Y., Fan, C.-Y., & Zhou, Z.-K. (2018). Perceived stress and mobile phone addiction in Chinese adolescents: A moderated mediation model. Computers in Human Behavior, 87, 247–253.
+
+Liu, Q., Zhou, Z., Yang, X., Kong, F., Niu, G., & Fan, C. (2017). Mobile phone addiction and sleep quality among Chinese adolescents: A moderated mediation model. Computers in Human Behavior, 72, 108. 
+
+Löchtefeld, M., Böhmer, M., & Ganev, L. (2013). AppDetox: Helping users with mobile app addiction. In Proceedings of the 12th International Conference on Mobile and Ubiquitous Multimedia, MUM 2013. https://doi.org/10.1145/2541831.2541870
+
+Miakotko, L. (2017). The impact of smartphones and mobile devices on human health and life, 28. https://www.nyu.edu/classes/keefer/waoe/miakotkol.pdf 
+
+Parasuraman, S., Sam, A., Yee, S., Chuon, B., & Ren, L. (2017). Smartphone usage and increased risk of mobile phone addiction: A concurrent study.(Original Research Article)(Report). International Journal of Pharmaceutical Investigation, 7(3), 125–131.
+
+Parental Control & Kid Tracker. (2018) Retrieved from
+https://itunes.apple.com/au/app/parental-control-kid-tracker/id954029412?mt=8 
+Pellikka, H. (2014). Gamification in social media (Doctoral dissertation, Master Thesis. University of Oulu, Oulu. 20 April).
+
+Richter, G., Raban, D. R., & Rafaeli, S. (2015). Studying Gamification: The Effect of Rewards and Incentives on Motivation. In T. Reiners & L. C. Wood (Eds.), Gamification in Education and Business (pp. 21–46). Cham: Springer International Publishing. https://doi.org/10.1007/978-3-319-10208-5_2
+
+Roberts, J. A., & David, M. E. (2016). My life has become a major distraction from my cell phone: Partner phubbing and relationship satisfaction among romantic partners. Computers in Human Behavior, 54, 134–141. https://doi.org/10.1016/j.chb.2015.07.058
+
+Roberts, J. A., Petnji Y., L. H., & Manolis, C. (2014). The invisible addiction: Cell-phone activities and addiction among male and female college students. Journal of Behavioral Addictions, 3(4), 254–265. https://doi.org/10.1556/JBA.3.2014.015 
+
+Roberts, J. A., Pullig, C., & Manolis, C. (2015). I need my smartphone: A hierarchical model of personality and cell-phone addiction. Personality and Individual Differences, 79, 13–19. https://doi.org/10.1016/j.paid.2015.01.049 
+
+Salehan, M., & Negahban, A. (2013). Social networking on smartphones: When mobile phones become addictive. Computers in Human Behavior, 29(6), 2632–2639. https://doi.org/10.1016/j.chb.2013.07.003
+
+‎Screen Time Parental Control on the App Store. (2018). Retrieved from https://itunes.apple.com/au/app/screen-time-parental-control/id1055315077?mt=8 
+
+‎SPACE - Break phone addiction on the App Store. (2018). Retrieved from https://itunes.apple.com/au/app/space-break-phone-addiction/id916126783?mt=8 
+
+Taylor & Francis. "Gamification for behavior change: What is it and how is it useful?." ScienceDaily. ScienceDaily, 18 November 2014. <www.sciencedaily.com/releases/2014/11/141118163622.htm>.
+
+Wilmer, H. H., Sherman, L. E., & Chein, J. M. (2017). Smartphones and Cognition: A Review of Research Exploring the Links between Mobile Technology Habits and Cognitive Functioning. Frontiers in Psychology, 8. https://doi.org/10.3389/fpsyg.2017.00605
