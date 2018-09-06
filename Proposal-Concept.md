@@ -68,12 +68,12 @@ The allure of games, as stated by Taylor and Francis (2014), is self-efficacy - 
 
 There have been debates arguing that users could explicitly want to complete all the achievements, hence making that their primary goal instead of focusing on their initial goals (Pellikka, n.d.). To ensure that this is not a frequent occurrence within our user base, the team has come up with multiple countermeasures that could potentially solve the issue of addiction towards our app. Such measures include a limit on daily rewards, and back-end monitoring. In terms of daily limits, we plan on implementing a fixed limit to the total number of activities a user can complete each day. By doing so, we believe that it would deter addiction towards using the app, as there would be less incentive to visit it once the daily limit has been achieved. Whereas with back-end monitoring, the team would be able to better understand our user base through the identification of the most frequently used/visited elements within the app. That way, we can make adjustments (if necessary) to the app throughout its lifespan, to ensure that users will continue to use it effectively.
 
-# Design Opportunity
+# 3.0 Design Opportunity
 There are currently a range of applications(apps) that are available on the market but they have several aspects that may not be too appealing such as too controlling on the user in the aspect that it monitors them and tracks them or that it gamifies the experience too much which may lead to addiction of the app. Presently, there is no app that would suit the specific needs or produce the effect that we want. 
 
 The aim of this project is to teach time management, which should consequently reduce the overall time a user spends on their phone. Our target audience is young teenagers. The reason for targeting a younger audience is that it is easier to change their behavior as they are more easily influenced than adults. Our app is not targeted towards children since their parents can take away the device if this problem (overuse/addiction) is apparent, solving the problem immediately. As for adults, there are current existing apps that have similar functions but don’t gamify the experience as much, giving it a more formal or proper feel. As our team aims to change a user’s behaviour by reducing their mobile phone usage and encouraging time management, this project can be classified as persuasive technology.
 
-## App Functionality
+## 3.1 App Functionality
 This app will have the following functionalities:
 * Family management/overview system
   * Parents are able to view their child’s progress and usage patterns
@@ -91,16 +91,16 @@ This app will have the following functionalities:
 * App usage tracking (for parents to identify their child’s habits)
 * Specific app lockdowns
 
-## Initial Sketches
+## 3.2 Initial Sketches
 The UI of our mobile application will be a minimalist design style, which allows the user to easily retrieve and navigate to the most relevant information effectively with minimal use of graphical elements. Our application will follow this guideline which will use clear and concise headlines, simple and basic icons, colour extraction and negative space to create a minimal look.
 
 ![](https://github.com/deco3500-2018/Passionfruit/blob/master/3.2%20Initial%20sketches%2001.PNG)
 ![](https://github.com/deco3500-2018/Passionfruit/blob/master/3.2%20Initial%20sketches%2002.PNG)
 
-# Plan of Work
+# 4.0 Plan of Work
 ![](https://github.com/deco3500-2018/Passionfruit/blob/master/4.0%20Plan%20of%20work.PNG)
 
-## Research Phase
+## 4.1 Research Phase
 In this phase, the team will extensively and rigorously research on our domain/problem space. This is to ensure the team gains a better understanding of the domain and potential solutions. Research will be obtained through journal articles, observations and user testing. This phase is vital as it forms the basis of the project.
 
 **Industry Research**
@@ -109,13 +109,74 @@ Industry Research is conducted to discover what current apps are available, and 
 **User Research**
 User research is important as it concerns our target audience. The project must be designed in a way that will appeal to our target users otherwise our app may fail. To do so, we need to find out the wants and needs of our audience, which for our case is teenagers. Potential areas that we can look into is what apps they use, how they use it, why they use it and when they use it, as well as what appeals to them in functionalities and design. Furthermore we can also look at reviews that users have done on similar apps. This will give us a gauge on what users dislike and like about certain apps.
 
-## Requirements and Design Phase
-## Iteration and Evaluation Phase
-## Final Prototype
-# Team
-## Team Members
-## SCORE Analysis
+## 4.2 Requirements and Design Phase
+The requirements and design will stem from the research. These include aspects such as what functions should be included or excluded as well as how the app should work and look. This phase will decide what needs to be done in regards to building the prototype. Although data from the initial research phase can be used, the design should not be based solely on it. Primary research for requirements and design can be gathered through methods such as surveys and interviews.
 
+**Surveys**
+Surveys are a cheap and inexpensive method of gathering data. They are also fast to make and have a wide reach as it can be done online or in real life. The survey can be used to gain an understanding of what apps have been used and their experiences with it. Ideally, the surveys would be completed by those in our target audience. However, the downside may be a low response rate. 
 
+**Interviews**
+Interviews can serve the same purpose as surveys but it is more costly and takes more time. However, the data gained can also be more in depth and detailed. Interviews can be in groups or individuals and formal or informal. Interviews can prove to be useful as the interviewees may expand more on their experiences in a interview than opposed to a survey. They also usually achieve a higher response rate than surveys.  
 
+**Design**
+The designing aspect of this phase will consist of establishing a set of requirements that we have determined from using the data gained during our research phase. The design will consider multiple factors such as the functionalities that should be included, what the UI should look like, and interaction types (touch, tap, drag, etc). The initial concept of the design will have wireframes made. If user testing goes well, it would then be made into a prototype which would then be iterated through several times. 
 
+## 4.3 Iteration and Evaluation Phase
+The iteration and evaluation phase will mainly consist of user testing, data analysis and making changes to our prototype. The prototypes will be user tested, which will give us an indicator on how the design and functions of the apps were perceived by the users. The results would then be analysed to determine what was done “right” and “wrong” with respect to achieving our intended goal. Changes would then be made accordingly, and this process will be done multiple times to refine our project. 
+
+At the end of each user testing, feedback will be gathered and analysed. The feedback would then be implemented appropriately and more testing will be done. The first iteration of the project will be a low fidelity prototype in which wireframes will demonstrate to users a general overview of what the proposed app would look like, and do. Many of the functionalities may be simulated at first however through each iteration, more functionalities may be added and tested.
+
+## 4.4 Final Prototype
+The final prototype that our team will deliver is a proof-of-concept prototype, with both functional and simulated aspects. Thus, it needs to be a high fidelity prototype which should give the users an accurate feel of what the app can do and how it would look. The user experience with our final prototype should be as close to the user experience with an identical, fully functional app. This can be achieved through a combination of coding the actual functions and prototyping resources such as InVision or Marvel.
+
+# 5.0 Team
+## 5.1 Team Members
+We are a team of like minded people with the same goals for this project, each of us with a wide range of skills that overlap. For this reason, this team has no team leader. Instead of having explicit delegation of work, our team has adopted the scrum method where the team decides on a set of tasks that need to be completed and members assign tasks to themselves on their own accord. This method allows members to pick tasks that appeal to them the most, or align with their skillset, and contribute to the project effectively.
+
+**Kevin Ong** 
+Kevin is a 3rd year Bachelor’s of IT student with a foundation in mostly front-end programming (Java, HTML and Python). However, throughout his years of study, he has found a particular fondness towards User Experience Design. He believes that the success of any system relies heavily on the design decisions that are made behind the curtains, and that only through extensive user testing and requirements gathering, would creators and developers be able to make something that stands out from the crowd. By undertaking this course, Kevin hopes to hone his UX craftsmanship, as well as his ability to work with others who are also striving towards a similar goal.
+
+**Nicholas Tran**
+Nick is studying multimedia design, and his main focus is on user experience and design. He thinks that the project would require extensive research and testing as we would have to design and create a prototype for a specific target group. However, for the prototype, he believes that it will make use of all the skills that he has learnt in previous courses. Throughout this course, he hopes to practice and advance his UX design skills through user testing and user research.
+
+**Winifred Liang**
+Winifred is studying Software Engineering and has some experience in backend programming, as well as database management. She has never done courses that required explicit research work to be done, hence she intends to learn as many skills as she can in research. This includes sourcing for quality papers, knowing what tools to use for citation and bibliography, and being able to pull out relevant information from an article that supports her research. She also hopes to achieve a better understanding of design through this project. There are many theories and rules when it comes to designing for human-computer interaction that she is unaware of, and she intends to learn and use this knowledge for her future projects in developing software.
+
+**Weng Lam Sek**
+Weng Lam is majoring in User Experience Design. She believes that by being involved in  plenty of in-depth research, it would prove to be useful in ascertaining and understanding the user base and their requirements in order to better design and provide them with the best user experience possible. Therefore, throughout this course, she hopes that she is able to practice her UX design skills that she has learnt from previous courses, which are user testing, prototyping, graphic design, human-computer interaction theories, user-centered research, and evaluation.  Although she is not a programmer, she is willing to try to learn and improve her programming skills in this course, and she plans to do her best to collaborate with the team and contribute to the project. 
+
+### 5.1.1 Tool and Meetings
+The following table describes the softwares that our team will be using, with a brief description of their purpose.
+
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/5.1.1%20Tools%20and%20Meetings.PNG)
+
+The team will also be making use of the weekly practical and workshop sessions to meet up, discuss, and work on the project. The following table provides details of these weekly sessions
+
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/5.1.1%20Tools%20and%20Meetings%2001.PNG)
+
+## 5.2 SCORE Analysis
+### 5.2.1 Strengths
+**5.2.1.1 Team**
+Our team comprises of 4 members, with skills ranging from database management, front-end and back-end programming to UX design, user-based research and testing. The strength of our team is that we all have previous knowledge from previous courses, so aspects such as user search, UX design, user testing or prototyping are not new to us. This allows us to work faster and effectively as everyone is clear on what needs to be done and how. Moreover, team members have prior experience in using the resources shown in the table in 5.2.1.2 to create prototypes. Team members also have no personality clashes and are all very supportive of one another, offering to help when another teammate is stuck on a problem.
+
+**5.2.1.2 Project**
+Since our target audience is primarily young teenagers, there are a plethora of existing research revolving around mobile phone addiction and its effects, thus providing us with plenty of resources for our domain research. These resources aid in the brainstorming process and allow for further investigation into the issues through the many insights that come from different perspectives with regard to mobile phone addiction. This in turn leads to a more holistic approach when it comes to the design and development of our proposed app. Also, through the use of this data, it will help us in refining our project to appeal to teenagers (functionality-wise and aesthetically). Most importantly, the research data provides us with a deeper understanding of user behaviours and intentions when using similar existing applications.
+
+Another strength would be the fact that there are numerous apps similar to our apps, which allows us to see what current apps have done and how users have reacted to them through reviews or forum discussions. We can learn from their “mistakes” through observing which components appeal and don’t to the users.
+
+### 5.2.2 Challenges
+**5.2.2.1 Team**
+Good teamwork is vital to a successful project and it is important that our team has a clear goal in mind, and that we all understand the current situation before moving onto the next phase in the project. Since all members are from different majors and backgrounds, it can be difficult to avoid arising conflicts with the team. To counter this, our team has come up with a communication agreement and a conflict resolution agreement in our team contract.
+
+**5.2.2.2 Project**
+The main challenge of this project is user testing as our target audience are young teenagers. If user testing were to be done, say in a school environment, then special permissions and parental consent may be required. There are also time constraints for this project. As the time given for design and prototyping is quite short, there may not be enough time for each team member to learn and develop the new skills required to build a functional prototype.
+
+### 5.2.3 Options
+**5.2.3.1 Team**
+As mentioned previously, due to the time constraint, our team risks being unable to achieve some of our goals. Specifically, that team members are unable to learn and advance the skills they want. On the other hand, in the event the time constraint does not affect us at all, team members have the opportunity to gain new skills and hone existing ones.
+ 
+**5.2.3.2 Project**
+After doing some research and data gathering for our project, we will produce different prototypes and test them. Since the prototype may not be fully functional and contain minimal features, there will be an opportunity to further develop our product and sell to the market. Although this project has considered the target user carefully when designing and meeting user needs, our team still runs the risk of having the product fail since it is extremely difficult to guarantee that the product will be successful in the open market.
+
+### 5.2.4 Responses
+Although our prototype will be a human-centered design, users may not respond to the app as expected by our team. Users may not be able to fully appreciate the functionalities without a fully functional app where they can add their own tasks and see for themselves how useful it could be. This should be mitigated with a fully functional app, however users may also find that our app does not suit their specific needs and hence uninstall or not use it at all.
