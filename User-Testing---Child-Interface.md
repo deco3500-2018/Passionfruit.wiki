@@ -27,6 +27,7 @@ In this section, you will need to navigate to the Leaderboard page to answer the
 ![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/Child-Features%20(6).PNG)
 ![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/Child-Features%20(7).PNG)
 
+
 # Navigation
 ## Task 1: Sync with a Parent device
 ![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/Child-Navigation%20(1).PNG)
@@ -42,6 +43,7 @@ In this section, you will need to navigate to the Leaderboard page to answer the
 
 ## Task 5: View your position on the Leaderboard
 ![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/Child-Navigation%20(5).PNG)
+
 
 # Aesthetics
 ## Task 1: Open the App
