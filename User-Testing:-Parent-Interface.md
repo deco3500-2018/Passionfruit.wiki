@@ -21,11 +21,15 @@ In this section, you will need to follow the following steps and answer question
 4. View their most used apps
 5. Add an app to lockdown in the event your child uses up all their time allowance for the week
 
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p2.PNG)
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p2.PNG)
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p2.PNG)
-![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p2.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p4.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p5.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p6.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p7.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p8.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p9.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p10.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p11.PNG)
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p12.PNG)
 
-
-# Task 4: Visit your profile page 13
-
+# Task 4: Visit your profile page
+![](https://github.com/deco3500-2018/Passionfruit/blob/master/UserTesting/p13.PNG)
