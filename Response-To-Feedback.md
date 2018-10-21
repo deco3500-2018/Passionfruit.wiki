@@ -4,5 +4,5 @@
 # Ease of Navigation to Achievement Page
 ![Ease of Navigation to Achievement Page](https://user-images.githubusercontent.com/25834866/47265367-5985f100-d56a-11e8-9776-86ed3daa47b7.png)
 
-# Ease of Navigating to Time Bank Page
+# Expectations of Time Bank Location
 ![Time Bank Navigation](https://user-images.githubusercontent.com/25834866/47265368-5985f100-d56a-11e8-9fe0-c0123ba5f03d.png)
