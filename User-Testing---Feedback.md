@@ -1,3 +1,5 @@
+After conducting user tests, we obtained further insights on the needs of our target users. Notable responses are included in this page and our team has improved the design according to the feedback.
+
 # Ease of Device Synchronization
 ![Synchronizing With Parent Device](https://user-images.githubusercontent.com/25834866/47265366-58ed5a80-d56a-11e8-8730-f6c3df17d5e5.png)
 
