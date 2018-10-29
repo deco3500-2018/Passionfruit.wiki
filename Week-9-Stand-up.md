@@ -1,18 +1,13 @@
-# What has been done
+# What Has Been Done:
 ## Concept Refinement and Solidification
-During Week 9's stand-up session with the tutors, 
+The stand-up session was an especially eye-opening one, as we had in-depth discussions with the tutors about our project's concept and the implications behind the copious amounts of research that was done regarding our domain. The discussions led to us further refine and solidify our project's core concept and direction.
 
-## Research
+## Surveys and Questions
+The tutors provided us with plenty of ideas and insights on coming up with effective surveys and questions that could be used to gather important data from user testing. This would be done after we've come up with our first prototype.
 
-## Questions for User Testing
+## Feedback from Tutors:
+* Idea is sound, but may require further research with regard to user retention (Gamification being the solution)
+* Surveys should be carried out with a specific focus, thus having multiple surveys to gather data on multiple fronts seems to be the best method of gathering as much data as possible
 
-## Creating Initial Sketches and 1st Prototype
-
-# Feedback from tutor:
-* Survey questions were too general, and it was unclear what we were testing - Navigation? Functionality?
-* As our target demographic were teenagers (still in school), it could be tough to obtain permission and consent to conduct testing on them so we may have to use proxys
-* Initial sketches and prototype look fine, although we should think about the social aspect of this solution - how can we incorporate it?
-
-# Reflection and Plan:
-
-
+# Reflection and Plan
+We had to begin the prototyping process as soon as possible, such that we could gather enough information to follow-up with a more refined prototype before the stand-up at Week 11. Overall, we believe that we're on the right track thus far.
